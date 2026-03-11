@@ -1,4 +1,4 @@
 # Code explanations
--[[Explanations of source code files]]
+- [[Explanations of source code files]]
 
 
