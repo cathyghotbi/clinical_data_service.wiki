@@ -162,12 +162,12 @@ This allows switching environments without modifying code.
 
 the project already demonstrates **many good practices**:
 
-✅ Layered architecture
-✅ Database constraints
-✅ CSV data import
-✅ REST-like API endpoints
-✅ Automated unit tests
-✅ Separate test database
+* ✅ Layered architecture
+* ✅ Database constraints
+* ✅ CSV data import
+* ✅ REST-like API endpoints
+* ✅ Automated unit tests
+* ✅ Separate test database
 
 This is actually **better structured than many student projects**.
 
