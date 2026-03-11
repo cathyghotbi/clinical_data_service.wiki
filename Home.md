@@ -4,5 +4,6 @@
 - [[Project Architecture Overview]]
 - [[Architecture and design decisions]]
 - [[Tricky parts]]
+- [[Improvements]]
 
 
